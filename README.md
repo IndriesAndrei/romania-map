@@ -1,3 +1,7 @@
+
+<img width="1331" height="918" alt="image" src="https://github.com/user-attachments/assets/19c307a2-5c2d-4a9c-aec7-6515236162b6" />
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
