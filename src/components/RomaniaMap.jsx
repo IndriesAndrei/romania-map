@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from "react";
+import { useState, useRef, useEffect } from "react";
 import RomaniaSVG from "../assets/Romania_counties.svg?react";
 import "../styles/RomaniaMap.css";
 import { idToKey } from "./idToKey";

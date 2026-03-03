@@ -4,12 +4,12 @@ export const idToKey = {
   "Arges": "Arges",
   "Bacau": "Bacau",
   "Bihor": "Bihor",
-  "Bistrita-Nasaud": "BistritaNasaud",   // no hyphen in value
+  "Bistrita-Nasaud": "BistritaNasaud", 
   "Botosani": "Botosani",
   "Brasov": "Brasov",
   "Braila": "Braila",
   "Buzau": "Buzau",
-  "Caras-Severin": "CarasSeverin",       // no hyphen in value
+  "Caras-Severin": "CarasSeverin",      
   "Calarasi": "Calarasi",
   "Cluj": "Cluj",
   "Constanta": "Constanta",
@@ -30,7 +30,7 @@ export const idToKey = {
   "Neamt": "Neamt",
   "Olt": "Olt",
   "Prahova": "Prahova",
-  "Satu-Mare": "SatuMare",                // no hyphen in value
+  "Satu-Mare": "SatuMare",          
   "Salaj": "Salaj",
   "Sibiu": "Sibiu",
   "Suceava": "Suceava",
